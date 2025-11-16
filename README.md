@@ -35,16 +35,16 @@ npm run start:dev
 => Test APIs
 
 Add item:
-curl -X POST http://localhost:4000/api/v1/mylist \
+curl -X POST http://localhost:8000/api/v1/mylist \
   -H "Content-Type: application/json" \
   -H "x-user-id: test-user-1" \
   -d '{"contentId":"movie-1","contentType":"movie","title":"Movie 1"}'
 
 List items:
-curl "http://localhost:4000/api/v1/mylist?page=1&limit=10" -H "x-user-id: test-user-1"
+curl "http://localhost:8000/api/v1/mylist?page=1&limit=10" -H "x-user-id: test-user-1"
 
 Remove item:
-curl -X DELETE http://localhost:4000/api/v1/mylist/movie-1 -H "x-user-id: test-user-1"
+curl -X DELETE http://localhost:8000/api/v1/mylist/movie-1 -H "x-user-id: test-user-1"
 
 => Tests
 Start docker-compose then:
